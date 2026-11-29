@@ -4,7 +4,7 @@ dependency 'kora_lib'
 lua54 'yes'
 author 'Kora'
 description 'Trucking job to haul cargo for money with an integrated skill system'
-version '0.2.2'
+version '1.0.0'
 
 dependencies {
     'kora_lib',
