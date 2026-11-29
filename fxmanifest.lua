@@ -1,6 +1,6 @@
 fx_version 'cerulean'
+name 'kora_truckerjob'
 game 'gta5'
-dependency 'kora_lib'
 lua54 'yes'
 author 'Kora'
 description 'Trucking job to haul cargo for money with an integrated skill system'
