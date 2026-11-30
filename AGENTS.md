@@ -1,6 +1,6 @@
 # kora_truckerjob agent guide
 
-`kora_truckerjob` is a Kora freight job: players accept generated delivery contracts in a `kora_lib` NUI app opened via `kora_target`, haul a server-spawned trailer with a depot truck, earn XP and skill points, and buy trucks. Layout: `fxmanifest.lua`, `config.lua` (shared config and coordinates), `client/client.lua` (app, zones, prompts, blips, delivery watch), `server.lua` (contract board, vehicle spawning, payout and progression authority), `fft_hooks.lua` (optional test hooks), `test/` (offline Lua tests), `tests/` (kora_qa feature files), `html/images/` (NUI images) and `stream/` (map ymap).
+`kora_truckerjob` is a Kora freight job: players accept generated delivery contracts in a `kora_lib` NUI app opened via `kora_target`, haul a server-spawned trailer with a depot truck, earn XP and skill points, and buy trucks. Layout: `fxmanifest.lua`, `config.lua` (shared config and coordinates), `client/client.lua` (app, zones, prompts, blips, delivery watch), `server.lua` (contract board, vehicle spawning, payout and progression authority), `fft_hooks.lua` (optional test hooks), `.workspace/test/` (offline Lua tests), `tests/` (kora_qa feature files), `html/images/` (NUI images) and `stream/` (map ymap).
 
 ## Documentation
 
@@ -12,7 +12,7 @@ Docs rules: plain Markdown with `title`/`sidebar_position` front matter (no `id`
 
 ## Shared contribution standards
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before editing. Humans and agents follow
+Read [CONTRIBUTING.md](.github/CONTRIBUTING.md) before editing. Humans and agents follow
 the same Kora standards and self-contained local Lua checks. Preserve the domain
 constraints above and in module guides; record policy conflicts explicitly.
 
