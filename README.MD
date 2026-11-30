@@ -9,7 +9,7 @@
 
 # kora_truckerjob
 
-A server-authoritative freight job for the qbcore2 stack. Players accept generated contracts, collect a depot truck and assigned trailer, deliver cargo, earn XP, upgrade skills, and build a personal truck fleet.
+A server-authoritative freight job for the Kora framework. Players accept generated contracts, collect a depot truck and assigned trailer, deliver cargo, earn XP, upgrade skills, and build a personal truck fleet.
 
 ## Features
 
@@ -23,9 +23,13 @@ A server-authoritative freight job for the qbcore2 stack. Players accept generat
 - Truck return system with kora_vehiclekeys integration.
 - Configurable job settings.
 
+## Requirements
+
+`kora_theme`, `kora_lib`, `kora_core`, `kora_target` and `kora_vehiclekeys` (manifest dependencies: `kora_lib`, `kora_core`, `kora_target`).
+
 ## Installation
 
-Start these resources first, in order:
+The normal install path is the [Kora installer](https://github.com/KoraFiveM/kora-installer) or the [txAdmin recipe](https://github.com/KoraFiveM/txAdminRecipe). Manually, start these resources first, in order:
 
 ```cfg
 ensure kora_theme
@@ -76,3 +80,7 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>
 ```
 
 Full documentation: see [docs/](docs/index.md).
+
+## Licence
+
+GPL-3.0, see [LICENSE](LICENSE).
