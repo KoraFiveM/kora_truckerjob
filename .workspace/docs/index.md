@@ -31,7 +31,7 @@ Current version: see `version` in `fxmanifest.lua`.
 - [Freight Dispatch app](./ui.md) - the NUI app, target zones, prompts, keybinds and blips
 - [Events and callbacks](./events.md) - server callbacks, game events and other integration points
 - [Data storage](./database.md) - where player data is stored (no SQL tables)
-- [Testing](./testing.md) - offline tests and QA scenarios
+- [Testing](./testing.md) - offline tests
 - [Troubleshooting](./troubleshooting.md) - known caveats and common problems
 
 This resource registers no commands, no items and no ACE permissions, so there is no commands page.

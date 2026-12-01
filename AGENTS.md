@@ -1,6 +1,6 @@
 # kora_truckerjob agent guide
 
-`kora_truckerjob` is a Kora freight job: players accept generated delivery contracts in a `kora_lib` NUI app opened via `kora_target`, haul a server-spawned trailer with a depot truck, earn XP and skill points, and buy trucks. Layout: `fxmanifest.lua`, `config.lua` (shared config and coordinates), `client/client.lua` (app, zones, prompts, blips, delivery watch), `server/server.lua` (contract board, vehicle spawning, payout and progression authority), `client/fft_hooks.lua` (optional test hooks), `server/kora_versioncheck.lua`, `.workspace/patchnotes.md` and `.workspace/CHANGELOG.md` (release notes), `.workspace/test/` (offline Lua tests), `.workspace/qa/` (kora_qa feature files), `html/images/` (NUI images) and `stream/` (map ymap).
+`kora_truckerjob` is a Kora freight job: players accept generated delivery contracts in a `kora_lib` NUI app opened via `kora_target`, haul a server-spawned trailer with a depot truck, earn XP and skill points, and buy trucks. Layout: `fxmanifest.lua`, `config.lua` (shared config and coordinates), `client/client.lua` (app, zones, prompts, blips, delivery watch), `server/server.lua` (contract board, vehicle spawning, payout and progression authority), `client/fft_hooks.lua` (optional test hooks), `server/kora_versioncheck.lua`, `.workspace/patchnotes.md` and `.workspace/CHANGELOG.md` (release notes), `.workspace/test/` (offline Lua tests), `html/images/` (NUI images) and `stream/` (map ymap).
 
 ## Documentation
 
