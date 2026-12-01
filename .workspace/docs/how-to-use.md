@@ -100,7 +100,7 @@ The server re-verifies everything: the trailer is the one it spawned, the player
 
 After completing or abandoning, a "Truck Return" blip (sprite 477, green) and a zone around `Config.Coords.TruckReturn` appear. Exit the truck inside the zone while the truck is within `Config.Return.maxDistance` of the return point. The server deletes the truck, removes the keys and the client notifies "Truck returned to the depot.". A truck that no longer exists or is wrecked can always be handed back. With `Config.Return.requireVehicleInZone = false` the position of the truck is not checked.
 
-The truck can also simply be kept and used for the next contract.
+The truck can also be kept and used for the next contract.
 
 ### Ending a contract early
 
