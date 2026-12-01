@@ -104,7 +104,7 @@ Destroyed vehicles are also detected through the `CEventNetworkVehicleUndrivable
 | `TrailerSpawns` | list of `vector4` | Trailer bays (default 20), named "Bay K" plus index |
 | `Deliveries` | list of `vector4` | Drop-off points; `w` is the heading the trailer must match (10 degree tolerance) |
 
-The distance level thresholds (1500, 3000, 5000, 7000 m) and the ranges mentioned above are constants in `server.lua`, not config. Deliveries do not have separate configuration per distance level; they are bucketed automatically.
+The distance level thresholds (1500, 3000, 5000, 7000 m) and the ranges mentioned above are constants in `server/server.lua`, not config. Deliveries do not have separate configuration per distance level; they are bucketed automatically.
 
 ## Cargo types
 

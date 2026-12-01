@@ -22,7 +22,7 @@ Each random contract has:
 | --- | --- |
 | Delivery point | Random entry of `Config.Coords.Deliveries` |
 | Distance | Straight-line distance in metres from `Config.Coords.JobStation` to the delivery point, rounded down |
-| Distance level | 1 up to 1500 m, 2 up to 3000 m, 3 up to 5000 m, otherwise 4 (the last step, 7000 m, is also level 4). These thresholds are fixed in `server.lua` |
+| Distance level | 1 up to 1500 m, 2 up to 3000 m, 3 up to 5000 m, otherwise 4 (the last step, 7000 m, is also level 4). These thresholds are fixed in `server/server.lua` |
 | Cargo level | Random key of `Config.DeliveryTypes` (1 to 4) |
 | Cargo | Random entry for that level: trailer model, image and a random label from `jobLabels` |
 | Expedited level | With `Config.TimedChanceGenerator` percent chance a random level 2 to 4, otherwise none |

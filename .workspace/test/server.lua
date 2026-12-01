@@ -107,7 +107,7 @@ function GetCurrentResourceName() return 'kora_truckerjob' end
 
 assert(loadfile(resourceRoot .. '/config.lua'))()
 playerCoords = vector3(Config.Coords.JobStation.x, Config.Coords.JobStation.y, Config.Coords.JobStation.z)
-assert(loadfile(resourceRoot .. '/server.lua'))()
+assert(loadfile(resourceRoot .. '/server/server.lua'))()
 assert(coroutine.resume(threads[1]))
 
 local dashboard = assert(callbacks['kora_truckerjob:server:dashboardRequested'](1))

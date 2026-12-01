@@ -36,7 +36,7 @@ dependencies { 'kora_lib', 'kora_core', 'kora_target' }
 shared_script '@kora_lib/init.lua'
 shared_scripts { '@kora_core/init.lua', 'config.lua' }
 client_scripts { 'client/client.lua', 'fft_hooks.lua' }
-server_script 'server.lua'
+server_script 'server/server.lua'
 files { 'html/images/**/*.webp' }
 this_is_a_map 'yes'
 ```
