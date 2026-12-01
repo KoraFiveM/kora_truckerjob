@@ -54,7 +54,7 @@ The server callbacks are listed in [Events and callbacks](../events.md).
 
 ## FFT test hooks
 
-`fft_hooks.lua` (client) is inert unless the convar `fft_kora_hooks` is `true`, for example `setr fft_kora_hooks true`. When enabled it adds:
+`client/fft_hooks.lua` (client) is inert unless the convar `fft_kora_hooks` is `true`, for example `setr fft_kora_hooks true`. When enabled it adds:
 
 | Export | Description |
 | --- | --- |

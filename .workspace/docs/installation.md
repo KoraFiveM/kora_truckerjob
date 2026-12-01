@@ -35,7 +35,7 @@ dependencies { 'kora_lib', 'kora_core', 'kora_target' }
 
 shared_script '@kora_lib/init.lua'
 shared_scripts { '@kora_core/init.lua', 'config.lua' }
-client_scripts { 'client/client.lua', 'fft_hooks.lua' }
+client_scripts { 'client/client.lua', 'client/fft_hooks.lua' }
 server_script 'server/server.lua'
 files { 'html/images/**/*.webp' }
 this_is_a_map 'yes'
@@ -71,7 +71,7 @@ The resource also streams `stream/hei_po1_06_strm_0.ymap`. The NUI images under 
 
 ## Optional FFT hooks
 
-`fft_hooks.lua` is loaded last on the client and returns immediately unless the convar `fft_kora_hooks` is `true`. See [API reference: Client export](./api/exports.md#fft-test-hooks).
+`client/fft_hooks.lua` is loaded last on the client and returns immediately unless the convar `fft_kora_hooks` is `true`. See [API reference: Client export](./api/exports.md#fft-test-hooks).
 
 ## Next steps
 

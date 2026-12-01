@@ -4,10 +4,10 @@
   "realms": {
     "client": [
       "client/client.lua",
-      "fft_hooks.lua"
+      "client/fft_hooks.lua"
     ],
     "server": [
-      "kora_versioncheck.lua",
+      "server/kora_versioncheck.lua",
       "server/server.lua"
     ],
     "shared": [
