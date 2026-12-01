@@ -4,11 +4,11 @@
   "realms": {
     "client": [
       "client/client.lua",
-      "fft_hooks.lua"
+      "client/fft_hooks.lua"
     ],
     "server": [
-      "kora_versioncheck.lua",
-      "server.lua"
+      "server/kora_versioncheck.lua",
+      "server/server.lua"
     ],
     "shared": [
       "config.lua"
@@ -38,7 +38,7 @@
     "txData/*",
     "storage/*",
     "stream/*",
-    "docs/*",
+    ".workspace/docs/*",
     "__pycache__/*",
     "modules/lookup/data/*"
   ],
