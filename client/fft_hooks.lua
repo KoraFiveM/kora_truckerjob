@@ -1,13 +1,17 @@
 -- Optional FFT development hooks (client). Listed last in fxmanifest.lua and
 -- inert unless `setr fft_kora_hooks true`. No other file references FFT.
-if GetConvar('fft_kora_hooks', 'false') ~= 'true' then return end
+if GetConvar('fft_kora_hooks', 'false') ~= 'true' then
+    return
+end
 
 local RUNNER = 'fft'
 local VERSION = 1
 local MAX_JOBS = 60
 
 local function session()
-    if GetResourceState(RUNNER) ~= 'started' then return nil end
+    if GetResourceState(RUNNER) ~= 'started' then
+        return nil
+    end
     local id = LocalPlayer.state.fftSession
     return type(id) == 'string' and id or nil
 end
@@ -27,7 +31,9 @@ function actions.dashboard()
 
     local jobs = {}
     for index, job in ipairs(type(snapshot.jobs) == 'table' and snapshot.jobs or {}) do
-        if index > MAX_JOBS then break end
+        if index > MAX_JOBS then
+            break
+        end
         jobs[#jobs + 1] = {
             id = tostring(job.id),
             active = job.active == true,
@@ -42,7 +48,9 @@ function actions.dashboard()
     local skills = type(rep.skills) == 'table' and rep.skills or {}
     local trucks = {}
     for name, owned in pairs(type(rep.trucks) == 'table' and rep.trucks or {}) do
-        if owned and #trucks < 16 then trucks[#trucks + 1] = tostring(name) end
+        if owned and #trucks < 16 then
+            trucks[#trucks + 1] = tostring(name)
+        end
     end
     table.sort(trucks)
 
@@ -51,7 +59,9 @@ function actions.dashboard()
         activeJobId = type(snapshot.activeJobId) == 'string' and snapshot.activeJobId or nil,
         rep = {
             skills = {
-                distance = tonumber(skills.distance), cargo = tonumber(skills.cargo), time = tonumber(skills.time),
+                distance = tonumber(skills.distance),
+                cargo = tonumber(skills.cargo),
+                time = tonumber(skills.time),
             },
             skillPoints = tonumber(rep.skillPoints),
             XP = tonumber(rep.XP),
@@ -61,12 +71,16 @@ function actions.dashboard()
     }
 end
 
-exports('fftVersion', function() return VERSION end)
+exports('fftVersion', function()
+    return VERSION
+end)
 exports('fftAction', function(action, ...)
     if GetInvokingResource() ~= RUNNER or not session() then
         return false, 'FFT hooks are disabled or session is not authorised'
     end
     local handler = actions[action]
-    if not handler then return false, 'Unsupported FFT action: ' .. tostring(action) end
+    if not handler then
+        return false, 'Unsupported FFT action: ' .. tostring(action)
+    end
     return handler(...)
 end)
