@@ -87,85 +87,126 @@ Config = {
         { name = 'phantom3', label = 'Phantom Custom', price = 100000 },
     },
 
-    DeliveryTypes = { -- Potentially rename to cargo     
+    DeliveryTypes = { -- Potentially rename to cargo
         [1] = { -- Skill Level
             {
                 trailer = 'trailers',
-                jobLabels = {'Furniture', 'Laptops', 'Computer Processors', 'Hoodies', 'T-Shirts', 'Speakers', 'Cameras', 'Headphones', 'Phones', 'Tires'}, -- Convert to locales?
+                jobLabels = {
+                    'Furniture',
+                    'Laptops',
+                    'Computer Processors',
+                    'Hoodies',
+                    'T-Shirts',
+                    'Speakers',
+                    'Cameras',
+                    'Headphones',
+                    'Phones',
+                    'Tires',
+                }, -- Convert to locales?
                 image = 'trailers.webp',
             },
             {
                 trailer = 'docktrailer',
-                jobLabels = {'Furniture', 'Laptops', 'Computer Processors', 'Hoodies', 'T-Shirts', 'Speakers', 'Cameras', 'Headphones', 'Phones', 'Tires'},
+                jobLabels = {
+                    'Furniture',
+                    'Laptops',
+                    'Computer Processors',
+                    'Hoodies',
+                    'T-Shirts',
+                    'Speakers',
+                    'Cameras',
+                    'Headphones',
+                    'Phones',
+                    'Tires',
+                },
                 image = 'docktrailer.webp',
             },
             {
                 trailer = 'trailers4',
-                jobLabels = {'Furniture', 'Laptops', 'Computer Processors', 'Hoodies', 'T-Shirts', 'Speakers', 'Cameras', 'Headphones', 'Phones', 'Tires'},
+                jobLabels = {
+                    'Furniture',
+                    'Laptops',
+                    'Computer Processors',
+                    'Hoodies',
+                    'T-Shirts',
+                    'Speakers',
+                    'Cameras',
+                    'Headphones',
+                    'Phones',
+                    'Tires',
+                },
                 image = 'trailers4.webp',
             },
         },
         [2] = {
             {
                 trailer = 'trailers3',
-                jobLabels = {'Home Lighting', 'Chairs', 'Couches', 'Soil'},
+                jobLabels = { 'Home Lighting', 'Chairs', 'Couches', 'Soil' },
                 image = 'trailers3.webp',
             },
             {
                 trailer = 'trailerlogs',
-                jobLabels = {'Wood Logs'},
+                jobLabels = { 'Wood Logs' },
                 image = 'trailerlogs.webp',
             },
             {
                 trailer = 'trailers2',
-                jobLabels = {'Fries', 'Chicken Pallets', 'Condiments', 'Beef Pallets', 'Beer Bottles'},
+                jobLabels = { 'Fries', 'Chicken Pallets', 'Condiments', 'Beef Pallets', 'Beer Bottles' },
                 image = 'trailers2.webp',
             },
         },
         [3] = {
             {
                 trailer = 'tr2',
-                jobLabels = {'Empty Vehicle Trailer'},
+                jobLabels = { 'Empty Vehicle Trailer' },
                 image = 'tr2.webp',
             },
             {
                 trailer = 'trflat',
-                jobLabels = {'Empty Flatbed Trailer'},
+                jobLabels = { 'Empty Flatbed Trailer' },
                 image = 'trflat.webp',
             },
             {
                 trailer = 'tvtrailer',
-                jobLabels = {'Camera Equipment', 'Lighting Equipment', 'Props', 'Speakers', 'Musical Instruments', 'Outfits', 'Stage Equipment'},
+                jobLabels = {
+                    'Camera Equipment',
+                    'Lighting Equipment',
+                    'Props',
+                    'Speakers',
+                    'Musical Instruments',
+                    'Outfits',
+                    'Stage Equipment',
+                },
                 image = 'tvtrailer.webp',
             },
             {
                 trailer = 'tanker2',
-                jobLabels = {'Corrosive Substances', 'Toxic Chemicals'},
+                jobLabels = { 'Corrosive Substances', 'Toxic Chemicals' },
                 image = 'tanker2.webp',
-            }
+            },
         },
         [4] = {
             {
                 trailer = 'tanker',
-                jobLabels = {'Fuel Tanker'},
+                jobLabels = { 'Fuel Tanker' },
                 image = 'tanker.webp',
             },
             {
                 trailer = 'tr3',
-                jobLabels = {'Yacht'},
+                jobLabels = { 'Yacht' },
                 image = 'tr3.webp',
             },
             {
                 trailer = 'tr4',
-                jobLabels = {'Full Vehicle Trailer'},
+                jobLabels = { 'Full Vehicle Trailer' },
                 image = 'tr4.webp',
             },
             {
                 trailer = 'trailerlarge',
-                jobLabels = {'Medicine', 'Laboratory Supplies', 'Medical Equipment'},
+                jobLabels = { 'Medicine', 'Laboratory Supplies', 'Medical Equipment' },
                 image = 'trailerlarge.webp',
-            }
-        }
+            },
+        },
     },
 }
 
@@ -404,4 +445,6 @@ Config.Coords = {
 }
 
 -- Registers this resource-owned configuration with kora_lib.
-if Kora and Kora.config and Kora.config.adopt then Config = Kora.config.adopt(Config) end
+if Kora and Kora.config and Kora.config.adopt then
+    Config = Kora.config.adopt(Config)
+end
